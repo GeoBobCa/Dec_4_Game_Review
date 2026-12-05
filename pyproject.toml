@@ -1,0 +1,6 @@
+[project]
+name = "december-04-bridge-review"
+version = "1.0.0"
+description = "Standalone Zensical bridge review for four friends"
+requires-python = ">=3.11"
+dependencies = ["zensical"]

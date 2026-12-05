@@ -1,0 +1,45 @@
+[project]
+site_name = "Four Friends: December 4 Bridge Review"
+site_description = "Bob, Georgena, Pat and Al review sixteen boards: bidding, play, defence and IMP comparisons."
+site_author = "Bob Johnson"
+docs_dir = "docs"
+site_dir = "site"
+use_directory_urls = true
+extra_css = ["stylesheets/extra.css"]
+nav = [
+  { "Welcome" = "index.md" },
+  { "Bob and Georgena" = "bob-and-georgena.md" },
+  { "Pat and Al" = "pat-and-al.md" },
+  { "Scores and IMPs" = [
+    { "Every board: scores and decisions" = "imps-review.md" },
+    { "How IMPs work" = "imps-explained.md" },
+  ] },
+  { "All sixteen boards" = [
+    { "Board index and downloads" = "all-boards.md" },
+    { "Board 1: Defending 3NT with very unequal hands" = "boards/board-01.md" },
+    { "Board 2: Show the four-card major before choosing notrump" = "boards/board-02.md" },
+    { "Board 3: Patient defence against an overbid contract" = "boards/board-03.md" },
+    { "Board 4: A long suit does not require a jump shift" = "boards/board-04.md" },
+    { "Board 5: Compete with the fit, then count unavoidable losers" = "boards/board-05.md" },
+    { "Board 6: Keep defensive entries and winners in mind" = "boards/board-06.md" },
+    { "Board 7: Consider entering with a five-card major" = "boards/board-07.md" },
+    { "Board 8: Revalue the whole hand before accepting an invitation" = "boards/board-08.md" },
+    { "Board 9: A partscore can be the right destination" = "boards/board-09.md" },
+    { "Board 10: A stopper is not the same as access to partner’s suit" = "boards/board-10.md" },
+    { "Board 11: Cash the available winners before declarer can discard" = "boards/board-11.md" },
+    { "Board 12: Discuss the limits of a weak two with a side suit" = "boards/board-12.md" },
+    { "Board 13: Evaluate your lead and continuation as one plan" = "boards/board-13.md" },
+    { "Board 14: Accept partner’s game invitation with a maximum" = "boards/board-14.md" },
+    { "Board 15: Match a vulnerable two-level overcall to suit quality" = "boards/board-15.md" },
+    { "Board 16: A strong opener still needs a response" = "boards/board-16.md" },
+  ] },
+]
+
+[project.theme]
+language = "en"
+features = ["navigation.sections", "navigation.top", "navigation.footer", "content.code.copy"]
+
+[project.markdown_extensions]
+tables = {}
+fenced_code = {}
+toc.permalink = true

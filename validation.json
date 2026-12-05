@@ -1,0 +1,12 @@
+{
+  "pages": 22,
+  "recorded_boards": 16,
+  "lin_downloads": 16,
+  "new_tab_handviewer_links": 79,
+  "toml": "parsed",
+  "navigation": "all 22 unique targets exist",
+  "relative_links_and_fragments": "all resolve",
+  "totals": "full session and four-friends-only checked",
+  "zensical_build": "not run: package unavailable and PyPI DNS inaccessible",
+  "live_handviewer_rendering": "not tested"
+}
